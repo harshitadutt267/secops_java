@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\MathClampShouldBeUsedWithCorrectRangesTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "bug_math_clamp_should_be_used_with_correct_ranges",
+      "message": "Always verify that the minimum value is less than or equal to the maximum value when using Math.clamp, and ensure the clamping range is appropriate for the context.",
+      "line": 4,
+      "status": "violation"
+    }
+  ]
+}

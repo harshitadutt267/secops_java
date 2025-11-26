@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\SpringSpELSyntaxTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "spring_spel_expression_valid_syntax",
+      "message": "Validate SpEL expressions in @Value annotations for proper syntax. Consider using safe navigation operators or checking for null values.",
+      "line": 5,
+      "status": "violation"
+    }
+  ]
+}

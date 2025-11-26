@@ -1,0 +1,18 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\FusedLocationBatteryPowerTest.java",
+  "vulnerabilities_found": 2,
+  "findings": [
+    {
+      "rule_id": "maintainability_use_fused_location_battery_power",
+      "message": "Use Fused Location Provider API instead of multiple separate location providers for better battery optimization.",
+      "line": 14,
+      "status": "violation"
+    },
+    {
+      "rule_id": "maintainability_use_fused_location_battery_power",
+      "message": "Use Fused Location Provider API instead of multiple separate location providers for better battery optimization.",
+      "line": 13,
+      "status": "violation"
+    }
+  ]
+}

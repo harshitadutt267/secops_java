@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\RegexContradictoryLookaheadTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "regex_lookahead_assertions_should_not_be_contradictory",
+      "message": "Review and correct any contradictory lookahead assertions in regular expressions to ensure the pattern can match as intended.",
+      "line": 5,
+      "status": "violation"
+    }
+  ]
+}

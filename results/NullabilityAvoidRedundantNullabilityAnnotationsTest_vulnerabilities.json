@@ -1,0 +1,30 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\NullabilityAvoidRedundantNullabilityAnnotationsTest.java",
+  "vulnerabilities_found": 4,
+  "findings": [
+    {
+      "rule_id": "nullability_avoid_redundant_nullability_annotations",
+      "message": "Remove any redundant nullability annotations from your code. Only use nullability annotations where they provide meaningful information about the contract of a method, parameter, or field.",
+      "line": 6,
+      "status": "violation"
+    },
+    {
+      "rule_id": "nullability_avoid_redundant_nullability_annotations",
+      "message": "Remove any redundant nullability annotations from your code. Only use nullability annotations where they provide meaningful information about the contract of a method, parameter, or field.",
+      "line": 4,
+      "status": "violation"
+    },
+    {
+      "rule_id": "maintainability_avoid_reluctant_quantifier_empty_match",
+      "message": "Update regular expressions so that any reluctant quantifier is followed by an expression that cannot match the empty string.",
+      "line": 1,
+      "status": "violation"
+    },
+    {
+      "rule_id": "maintainability_avoid_reluctant_quantifier_empty_match",
+      "message": "Update regular expressions so that any reluctant quantifier is followed by an expression that cannot match the empty string.",
+      "line": 3,
+      "status": "violation"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\UnnamedVarDeclarationTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "java_unnamed_variable_declarations_should_use_the_var_identifier",
+      "message": "Use the 'var' identifier for unnamed variable declarations instead of explicit types.",
+      "line": 4,
+      "status": "violation"
+    }
+  ]
+}

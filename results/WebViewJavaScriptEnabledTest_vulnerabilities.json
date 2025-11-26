@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\WebViewJavaScriptEnabledTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "security_sensitive_webview_javascript_enabled",
+      "message": "Avoid enabling JavaScript in WebViews unless it is strictly required. If enabled, ensure that only trusted content is loaded and all user input is validated.",
+      "line": 12,
+      "status": "violation"
+    }
+  ]
+}

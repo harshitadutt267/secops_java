@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\PreferLocalVariableTypeInferenceTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "convention_prefer_local_variable_type_inference",
+      "message": "Use 'var' for local variable declarations when the type is obvious from the context, but avoid it when it would make the code less clear.",
+      "line": 1,
+      "status": "violation"
+    }
+  ]
+}

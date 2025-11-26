@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\LongTermAccessKeyTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "security_avoid_long_term_access_keys",
+      "message": "Avoid using long-term AWS access keys in your code or configuration. Use IAM roles or temporary credentials whenever possible. Regularly rotate and audit access keys, and remove unused keys immediately.",
+      "line": 1,
+      "status": "violation"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\MethodCallNoExceptionTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "bug_method_call_no_exception",
+      "message": "Review all method calls to ensure that they cannot throw unexpected exceptions. Validate input parameters and object states before invoking methods.",
+      "line": 3,
+      "status": "violation"
+    }
+  ]
+}

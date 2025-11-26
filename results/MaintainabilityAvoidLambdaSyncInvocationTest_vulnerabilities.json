@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\MaintainabilityAvoidLambdaSyncInvocationTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "maintainability_avoid_lambda_sync_invocation",
+      "message": "Refactor your code to avoid synchronous invocations between lambda functions. Use asynchronous mechanisms or event-driven workflows instead.",
+      "line": 1,
+      "status": "violation"
+    }
+  ]
+}

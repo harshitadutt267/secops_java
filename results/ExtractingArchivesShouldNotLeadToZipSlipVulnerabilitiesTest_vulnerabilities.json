@@ -1,0 +1,42 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\ExtractingArchivesShouldNotLeadToZipSlipVulnerabilitiesTest.java",
+  "vulnerabilities_found": 6,
+  "findings": [
+    {
+      "rule_id": "maintainability_avoid_excessive_class_dependencies",
+      "message": "Refactor classes to reduce the number of dependencies, splitting responsibilities and promoting better modular design.",
+      "line": 1,
+      "status": "violation"
+    },
+    {
+      "rule_id": "maintainability_avoid_excessive_class_dependencies",
+      "message": "Refactor classes to reduce the number of dependencies, splitting responsibilities and promoting better modular design.",
+      "line": 5,
+      "status": "violation"
+    },
+    {
+      "rule_id": "maintainability_avoid_reluctant_quantifier_empty_match",
+      "message": "Update regular expressions so that any reluctant quantifier is followed by an expression that cannot match the empty string.",
+      "line": 1,
+      "status": "violation"
+    },
+    {
+      "rule_id": "maintainability_avoid_reluctant_quantifier_empty_match",
+      "message": "Update regular expressions so that any reluctant quantifier is followed by an expression that cannot match the empty string.",
+      "line": 5,
+      "status": "violation"
+    },
+    {
+      "rule_id": "extracting_archives_should_not_lead_to_zip_slip_vulnerabilities",
+      "message": "Validate and sanitize file paths when extracting archives. Do not allow archive entries to write files outside the intended extraction directory.",
+      "line": 1,
+      "status": "violation"
+    },
+    {
+      "rule_id": "extracting_archives_should_not_lead_to_zip_slip_vulnerabilities",
+      "message": "Validate and sanitize file paths when extracting archives. Do not allow archive entries to write files outside the intended extraction directory.",
+      "line": 5,
+      "status": "violation"
+    }
+  ]
+}

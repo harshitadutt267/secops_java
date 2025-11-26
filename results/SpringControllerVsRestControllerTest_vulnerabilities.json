@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\SpringControllerVsRestControllerTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "spring_replace_controller_with_restcontroller",
+      "message": "Use @RestController instead of @Controller for REST endpoints to ensure correct response serialization and reduce boilerplate.",
+      "line": 6,
+      "status": "violation"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\RegexBoundariesNeverMatchedTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "regex_boundaries_should_not_be_used_in_a_way_that_can_never_be_matched",
+      "message": "Review the regular expression and ensure that boundary assertions are used correctly and do not make the pattern impossible to match.",
+      "line": 5,
+      "status": "violation"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\SimplifyMockitoMethodCallsTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "maintainability_simplify_mockito_calls",
+      "message": "Simplify Mockito method calls where possible.",
+      "line": 8,
+      "status": "violation"
+    }
+  ]
+}

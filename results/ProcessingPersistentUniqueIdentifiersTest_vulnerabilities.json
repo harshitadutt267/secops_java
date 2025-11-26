@@ -1,0 +1,18 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\ProcessingPersistentUniqueIdentifiersTest.java",
+  "vulnerabilities_found": 2,
+  "findings": [
+    {
+      "rule_id": "security_processing_persistent_unique_identifiers",
+      "message": "Avoid processing persistent unique identifiers unless absolutely necessary. If required, ensure data is anonymized and access is restricted to trusted code only.",
+      "line": 1,
+      "status": "violation"
+    },
+    {
+      "rule_id": "security_processing_persistent_unique_identifiers",
+      "message": "Avoid processing persistent unique identifiers unless absolutely necessary. If required, ensure data is anonymized and access is restricted to trusted code only.",
+      "line": 4,
+      "status": "violation"
+    }
+  ]
+}

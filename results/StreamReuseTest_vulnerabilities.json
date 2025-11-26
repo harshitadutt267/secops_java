@@ -1,0 +1,48 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\StreamReuseTest.java",
+  "vulnerabilities_found": 7,
+  "findings": [
+    {
+      "rule_id": "bug_stream_pipeline_should_not_be_reused_java",
+      "message": "Do not attempt to reuse a Stream pipeline after it has been consumed. Always create a new Stream pipeline for each operation.",
+      "line": 14,
+      "status": "violation"
+    },
+    {
+      "rule_id": "bug_stream_pipeline_should_not_be_reused_java",
+      "message": "Do not attempt to reuse a Stream pipeline after it has been consumed. Always create a new Stream pipeline for each operation.",
+      "line": 13,
+      "status": "violation"
+    },
+    {
+      "rule_id": "bug_stream_pipeline_should_not_be_reused_java",
+      "message": "Do not attempt to reuse a Stream pipeline after it has been consumed. Always create a new Stream pipeline for each operation.",
+      "line": 11,
+      "status": "violation"
+    },
+    {
+      "rule_id": "bug_stream_pipeline_should_not_be_reused_java",
+      "message": "Do not attempt to reuse a Stream pipeline after it has been consumed. Always create a new Stream pipeline for each operation.",
+      "line": 10,
+      "status": "violation"
+    },
+    {
+      "rule_id": "bug_stream_pipeline_should_not_be_reused_java",
+      "message": "Do not attempt to reuse a Stream pipeline after it has been consumed. Always create a new Stream pipeline for each operation.",
+      "line": 8,
+      "status": "violation"
+    },
+    {
+      "rule_id": "bug_stream_pipeline_should_not_be_reused_java",
+      "message": "Do not attempt to reuse a Stream pipeline after it has been consumed. Always create a new Stream pipeline for each operation.",
+      "line": 7,
+      "status": "violation"
+    },
+    {
+      "rule_id": "bug_stream_pipeline_should_not_be_reused_java",
+      "message": "Do not attempt to reuse a Stream pipeline after it has been consumed. Always create a new Stream pipeline for each operation.",
+      "line": 6,
+      "status": "violation"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\JavaExactAlarmsShouldNotBeAbusedTest.java",
+  "vulnerabilities_found": 8,
+  "findings": [
+    {
+      "rule_id": "maintainability_avoid_excessive_class_dependencies",
+      "message": "Refactor classes to reduce the number of dependencies, splitting responsibilities and promoting better modular design.",
+      "line": 1,
+      "status": "violation"
+    },
+    {
+      "rule_id": "maintainability_avoid_excessive_class_dependencies",
+      "message": "Refactor classes to reduce the number of dependencies, splitting responsibilities and promoting better modular design.",
+      "line": 14,
+      "status": "violation"
+    },
+    {
+      "rule_id": "maintainability_avoid_excessive_class_dependencies",
+      "message": "Refactor classes to reduce the number of dependencies, splitting responsibilities and promoting better modular design.",
+      "line": 10,
+      "status": "violation"
+    },
+    {
+      "rule_id": "maintainability_avoid_reluctant_quantifier_empty_match",
+      "message": "Update regular expressions so that any reluctant quantifier is followed by an expression that cannot match the empty string.",
+      "line": 1,
+      "status": "violation"
+    },
+    {
+      "rule_id": "maintainability_avoid_reluctant_quantifier_empty_match",
+      "message": "Update regular expressions so that any reluctant quantifier is followed by an expression that cannot match the empty string.",
+      "line": 14,
+      "status": "violation"
+    },
+    {
+      "rule_id": "maintainability_avoid_reluctant_quantifier_empty_match",
+      "message": "Update regular expressions so that any reluctant quantifier is followed by an expression that cannot match the empty string.",
+      "line": 10,
+      "status": "violation"
+    },
+    {
+      "rule_id": "java_exact_alarms_should_not_be_abused",
+      "message": "Use inexact alarms or other scheduling mechanisms when possible to reduce battery consumption.",
+      "line": 1,
+      "status": "violation"
+    },
+    {
+      "rule_id": "java_exact_alarms_should_not_be_abused",
+      "message": "Use inexact alarms or other scheduling mechanisms when possible to reduce battery consumption.",
+      "line": 10,
+      "status": "violation"
+    }
+  ]
+}

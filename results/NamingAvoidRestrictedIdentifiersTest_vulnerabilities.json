@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\NamingAvoidRestrictedIdentifiersTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "naming_avoid_restricted_identifiers",
+      "message": "Avoid using Java reserved words or restricted identifiers as variable, method, class, or other symbol names.",
+      "line": 1,
+      "status": "violation"
+    }
+  ]
+}

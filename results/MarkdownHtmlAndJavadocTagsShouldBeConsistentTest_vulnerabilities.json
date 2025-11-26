@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\MarkdownHtmlAndJavadocTagsShouldBeConsistentTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "java_markdown_html_and_javadoc_tags_should_be_consistent",
+      "message": "Review all code documentation and ensure that Markdown, HTML, and Javadoc tags are used in a consistent and appropriate manner. Avoid mixing different tag styles within the same documentation block.",
+      "line": 1,
+      "status": "violation"
+    }
+  ]
+}

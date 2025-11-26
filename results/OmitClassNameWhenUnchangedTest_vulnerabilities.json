@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\OmitClassNameWhenUnchangedTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "maintainability_omit_class_name_transform",
+      "message": "Omit the class name in transformation code when it does not change as part of the transformation.",
+      "line": 1,
+      "status": "violation"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\UnencryptedMobileDatabaseTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "security_avoid_unencrypted_mobile_databases",
+      "message": "Avoid unencrypted databases. Use SQLCipher or EncryptedSharedPreferences.",
+      "line": 7,
+      "status": "violation"
+    }
+  ]
+}

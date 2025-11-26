@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\MaintainabilitySetRegionExplicitlyWhenCreatingAwsClientTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "maintainability_set_region_explicitly_when_creating_awsclient",
+      "message": "Always specify the region explicitly when constructing an AwsClient instance.",
+      "line": 9,
+      "status": "violation"
+    }
+  ]
+}

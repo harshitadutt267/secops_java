@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\MotionSensorShouldNotUseGyroscopeTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "android_motion_sensor_should_not_use_gyroscope",
+      "message": "Review motion sensor implementations and remove unnecessary use of the gyroscope to optimize battery usage.",
+      "line": 8,
+      "status": "violation"
+    }
+  ]
+}

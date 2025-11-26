@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\PreferSwitchOverIfElseChainTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "java_prefer_switch_over_if_else_chain",
+      "message": "Refactor if-else chains that compare the same variable against multiple values into a switch statement or expression.",
+      "line": 1,
+      "status": "violation"
+    }
+  ]
+}

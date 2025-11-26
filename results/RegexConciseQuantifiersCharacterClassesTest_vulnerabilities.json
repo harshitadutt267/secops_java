@@ -1,0 +1,18 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\RegexConciseQuantifiersCharacterClassesTest.java",
+  "vulnerabilities_found": 2,
+  "findings": [
+    {
+      "rule_id": "regex_concise_quantifiers_character_classes",
+      "message": "Review regular expressions to remove unnecessary quantifiers and simplify character classes.",
+      "line": 6,
+      "status": "violation"
+    },
+    {
+      "rule_id": "regex_concise_quantifiers_character_classes",
+      "message": "Review regular expressions to remove unnecessary quantifiers and simplify character classes.",
+      "line": 5,
+      "status": "violation"
+    }
+  ]
+}

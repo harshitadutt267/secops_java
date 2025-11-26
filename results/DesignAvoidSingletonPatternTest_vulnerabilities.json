@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\DesignAvoidSingletonPatternTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "design_avoid_singleton_pattern",
+      "message": "Avoid using the Singleton pattern unless it is absolutely necessary. Prefer dependency injection or other design patterns that promote better testability and maintainability.",
+      "line": 1,
+      "status": "violation"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\SpringQualifierOnBeanTest.java",
+  "vulnerabilities_found": 2,
+  "findings": [
+    {
+      "rule_id": "spring_qualifier_on_bean_method",
+      "message": "@Qualifier should not be used on @Bean methods. Remove the @Qualifier annotation and use the bean name for injection where necessary.",
+      "line": 1,
+      "status": "violation"
+    },
+    {
+      "rule_id": "spring_qualifier_on_bean_method",
+      "message": "@Qualifier should not be used on @Bean methods. Remove the @Qualifier annotation and use the bean name for injection where necessary.",
+      "line": 4,
+      "status": "violation"
+    }
+  ]
+}

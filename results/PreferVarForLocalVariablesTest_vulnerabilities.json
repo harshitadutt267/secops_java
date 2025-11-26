@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\PreferVarForLocalVariablesTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "maintainability_prefer_var_local_variables",
+      "message": "Use 'var' instead of explicit types for local variable declarations when the type can be inferred from the context.",
+      "line": 1,
+      "status": "violation"
+    }
+  ]
+}

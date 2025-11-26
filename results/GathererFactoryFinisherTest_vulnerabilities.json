@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\GathererFactoryFinisherTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "maintainability_use_gatherer_factory_without_finisher",
+      "message": "Refactor Gatherer factory calls to use the overload without a finisher when passing defaultFinisher.",
+      "line": 9,
+      "status": "violation"
+    }
+  ]
+}

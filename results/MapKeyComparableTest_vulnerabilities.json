@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\MapKeyComparableTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "maintainability_require_comparable_map_key",
+      "message": "Always use types that implement Comparable as keys in sorted maps. Refactor custom key classes to implement Comparable when needed.",
+      "line": 6,
+      "status": "violation"
+    }
+  ]
+}

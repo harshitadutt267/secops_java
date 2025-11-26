@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\RemoveUnusedRecordComponentTypesTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "java_remove_unused_record_component_types",
+      "message": "Review pattern matching statements and remove types of record components that are not used in the code block.",
+      "line": 1,
+      "status": "violation"
+    }
+  ]
+}

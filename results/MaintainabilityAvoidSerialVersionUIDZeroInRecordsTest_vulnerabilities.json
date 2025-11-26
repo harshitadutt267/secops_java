@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\MaintainabilityAvoidSerialVersionUIDZeroInRecordsTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "maintainability_avoid_serialversionuid_zero_in_records",
+      "message": "Do not set serialVersionUID to 0L in records. Use a meaningful value or omit the field if serialization is not required.",
+      "line": 1,
+      "status": "violation"
+    }
+  ]
+}

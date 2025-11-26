@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\MaintainabilityExplainDeprecatedAnnotationsTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "maintainability_explain_deprecated_annotations",
+      "message": "Avoid using @Deprecated annotation. Add a rationale or guidance in the Javadoc or annotation when marking code as deprecated.",
+      "line": 2,
+      "status": "violation"
+    }
+  ]
+}

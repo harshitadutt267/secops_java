@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\TransformClassBuildTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "java_transformclass_method_should_be_used_instead_of_build_when_transforming_a_class",
+      "message": "Refactor code to use \"transformClass\" instead of \"build\" when performing class transformations.",
+      "line": 14,
+      "status": "violation"
+    }
+  ]
+}

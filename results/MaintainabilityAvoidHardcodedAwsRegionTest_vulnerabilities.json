@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\MaintainabilityAvoidHardcodedAwsRegionTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "maintainability_avoid_hardcoded_aws_region",
+      "message": "Refactor code to retrieve the AWS region from configuration or environment variables instead of hardcoding it.",
+      "line": 1,
+      "status": "violation"
+    }
+  ]
+}

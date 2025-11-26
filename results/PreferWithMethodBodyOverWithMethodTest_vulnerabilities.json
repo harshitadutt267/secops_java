@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\PreferWithMethodBodyOverWithMethodTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "java_prefer_withmethodbody_over_withmethod",
+      "message": "Refactor code to use 'withMethodBody' when defining methods in ClassBuilder instead of the generic 'withMethod'.",
+      "line": 1,
+      "status": "violation"
+    }
+  ]
+}

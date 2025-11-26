@@ -1,0 +1,18 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\SpringAvoidThisCallsOnProxyMethodsTest.java",
+  "vulnerabilities_found": 2,
+  "findings": [
+    {
+      "rule_id": "spring_avoid_this_calls_on_proxy_methods",
+      "message": "Avoid using @Transactional annotation. Do not call methods with Spring proxying annotations (e.g., @Transactional, @Async) via 'this'. Use dependency injection to access the proxy if needed.",
+      "line": 1,
+      "status": "violation"
+    },
+    {
+      "rule_id": "spring_avoid_this_calls_on_proxy_methods",
+      "message": "Avoid using @Transactional annotation. Do not call methods with Spring proxying annotations (e.g., @Transactional, @Async) via 'this'. Use dependency injection to access the proxy if needed.",
+      "line": 3,
+      "status": "violation"
+    }
+  ]
+}

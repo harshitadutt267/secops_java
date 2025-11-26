@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\ClassA.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "maintainability_resolve_circular_dependencies_classes",
+      "message": "Refactor classes to remove circular dependencies, using interfaces or design changes to decouple related classes.",
+      "line": 1,
+      "status": "violation"
+    }
+  ]
+}

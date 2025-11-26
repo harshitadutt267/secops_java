@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\DirtiesContextModeTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "maintainability_use_appropriate_dirtiescontext_modes",
+      "message": "Specify appropriate mode for @DirtiesContext annotation to avoid inefficient test execution.",
+      "line": 3,
+      "status": "violation"
+    }
+  ]
+}

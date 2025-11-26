@@ -1,0 +1,72 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\XmlSignatureTestTrigger.java",
+  "vulnerabilities_found": 11,
+  "findings": [
+    {
+      "rule_id": "security_validate_xml_signature",
+      "message": "Use secure XML signature validation libraries and follow best practices to prevent signature wrapping and related vulnerabilities.",
+      "line": 1,
+      "status": "violation"
+    },
+    {
+      "rule_id": "security_validate_xml_signature",
+      "message": "Use secure XML signature validation libraries and follow best practices to prevent signature wrapping and related vulnerabilities.",
+      "line": 36,
+      "status": "violation"
+    },
+    {
+      "rule_id": "security_validate_xml_signature",
+      "message": "Use secure XML signature validation libraries and follow best practices to prevent signature wrapping and related vulnerabilities.",
+      "line": 27,
+      "status": "violation"
+    },
+    {
+      "rule_id": "security_validate_xml_signature",
+      "message": "Use secure XML signature validation libraries and follow best practices to prevent signature wrapping and related vulnerabilities.",
+      "line": 10,
+      "status": "violation"
+    },
+    {
+      "rule_id": "security_validate_xml_signature",
+      "message": "Use secure XML signature validation libraries and follow best practices to prevent signature wrapping and related vulnerabilities.",
+      "line": 29,
+      "status": "violation"
+    },
+    {
+      "rule_id": "security_validate_xml_signature",
+      "message": "Use secure XML signature validation libraries and follow best practices to prevent signature wrapping and related vulnerabilities.",
+      "line": 3,
+      "status": "violation"
+    },
+    {
+      "rule_id": "security_validate_xml_signature",
+      "message": "Use secure XML signature validation libraries and follow best practices to prevent signature wrapping and related vulnerabilities.",
+      "line": 8,
+      "status": "violation"
+    },
+    {
+      "rule_id": "security_validate_xml_signature",
+      "message": "Use secure XML signature validation libraries and follow best practices to prevent signature wrapping and related vulnerabilities.",
+      "line": 30,
+      "status": "violation"
+    },
+    {
+      "rule_id": "security_validate_xml_signature",
+      "message": "Use secure XML signature validation libraries and follow best practices to prevent signature wrapping and related vulnerabilities.",
+      "line": 4,
+      "status": "violation"
+    },
+    {
+      "rule_id": "security_validate_xml_signature",
+      "message": "Use secure XML signature validation libraries and follow best practices to prevent signature wrapping and related vulnerabilities.",
+      "line": 2,
+      "status": "violation"
+    },
+    {
+      "rule_id": "security_validate_xml_signature",
+      "message": "Use secure XML signature validation libraries and follow best practices to prevent signature wrapping and related vulnerabilities.",
+      "line": 7,
+      "status": "violation"
+    }
+  ]
+}

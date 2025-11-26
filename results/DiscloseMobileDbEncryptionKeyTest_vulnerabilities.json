@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\DiscloseMobileDbEncryptionKeyTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "security_avoid_disclosing_mobile_db_encryption_keys",
+      "message": "Store encryption keys securely using platform-provided secure storage mechanisms (e.g., Android Keystore, iOS Keychain) and never expose them in code or logs.",
+      "line": 1,
+      "status": "violation"
+    }
+  ]
+}

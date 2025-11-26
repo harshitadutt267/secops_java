@@ -1,0 +1,66 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\SpringInjectingDataIntoStaticFieldsIsNotSupportedTest.java",
+  "vulnerabilities_found": 10,
+  "findings": [
+    {
+      "rule_id": "maintainability_avoid_excessive_class_dependencies",
+      "message": "Refactor classes to reduce the number of dependencies, splitting responsibilities and promoting better modular design.",
+      "line": 1,
+      "status": "violation"
+    },
+    {
+      "rule_id": "maintainability_avoid_excessive_class_dependencies",
+      "message": "Refactor classes to reduce the number of dependencies, splitting responsibilities and promoting better modular design.",
+      "line": 6,
+      "status": "violation"
+    },
+    {
+      "rule_id": "maintainability_avoid_excessive_class_dependencies",
+      "message": "Refactor classes to reduce the number of dependencies, splitting responsibilities and promoting better modular design.",
+      "line": 4,
+      "status": "violation"
+    },
+    {
+      "rule_id": "maintainability_avoid_excessive_class_dependencies",
+      "message": "Refactor classes to reduce the number of dependencies, splitting responsibilities and promoting better modular design.",
+      "line": 3,
+      "status": "violation"
+    },
+    {
+      "rule_id": "maintainability_avoid_reluctant_quantifier_empty_match",
+      "message": "Update regular expressions so that any reluctant quantifier is followed by an expression that cannot match the empty string.",
+      "line": 1,
+      "status": "violation"
+    },
+    {
+      "rule_id": "maintainability_avoid_reluctant_quantifier_empty_match",
+      "message": "Update regular expressions so that any reluctant quantifier is followed by an expression that cannot match the empty string.",
+      "line": 6,
+      "status": "violation"
+    },
+    {
+      "rule_id": "maintainability_avoid_reluctant_quantifier_empty_match",
+      "message": "Update regular expressions so that any reluctant quantifier is followed by an expression that cannot match the empty string.",
+      "line": 4,
+      "status": "violation"
+    },
+    {
+      "rule_id": "maintainability_avoid_reluctant_quantifier_empty_match",
+      "message": "Update regular expressions so that any reluctant quantifier is followed by an expression that cannot match the empty string.",
+      "line": 3,
+      "status": "violation"
+    },
+    {
+      "rule_id": "spring_injecting_data_into_static_fields_is_not_supported",
+      "message": "Spring does not support dependency injection into static fields. Use instance fields or initialization methods.",
+      "line": 1,
+      "status": "violation"
+    },
+    {
+      "rule_id": "spring_injecting_data_into_static_fields_is_not_supported",
+      "message": "Spring does not support dependency injection into static fields. Use instance fields or initialization methods.",
+      "line": 3,
+      "status": "violation"
+    }
+  ]
+}

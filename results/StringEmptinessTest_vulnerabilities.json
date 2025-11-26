@@ -1,0 +1,18 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\StringEmptinessTest.java",
+  "vulnerabilities_found": 2,
+  "findings": [
+    {
+      "rule_id": "string_is_empty_should_be_used_to_test_for_emptiness",
+      "message": "Use String.isEmpty() to test for string emptiness instead of other methods.",
+      "line": 7,
+      "status": "violation"
+    },
+    {
+      "rule_id": "string_is_empty_should_be_used_to_test_for_emptiness",
+      "message": "Use String.isEmpty() to test for string emptiness instead of other methods.",
+      "line": 4,
+      "status": "violation"
+    }
+  ]
+}

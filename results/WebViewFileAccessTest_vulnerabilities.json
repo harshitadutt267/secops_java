@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\WebViewFileAccessTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "security_file_access_webview",
+      "message": "Disable file access in WebViews unless strictly required. If enabled, ensure only trusted files are accessible and validate all input sources.",
+      "line": 12,
+      "status": "violation"
+    }
+  ]
+}

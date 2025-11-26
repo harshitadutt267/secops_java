@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\AvoidClassCastExceptionTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "reliability_avoid_class_cast_exception",
+      "message": "Check object types with instanceof or appropriate checks before casting to avoid runtime exceptions.",
+      "line": 4,
+      "status": "violation"
+    }
+  ]
+}

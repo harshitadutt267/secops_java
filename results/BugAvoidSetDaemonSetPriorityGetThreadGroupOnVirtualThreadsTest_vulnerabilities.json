@@ -1,0 +1,24 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\BugAvoidSetDaemonSetPriorityGetThreadGroupOnVirtualThreadsTest.java",
+  "vulnerabilities_found": 3,
+  "findings": [
+    {
+      "rule_id": "bug_avoid_setdaemon_setpriority_getthreadgroup_on_virtual_threads",
+      "message": "Do not call setDaemon, setPriority, or getThreadGroup on virtual threads. Use supported thread operations only.",
+      "line": 6,
+      "status": "violation"
+    },
+    {
+      "rule_id": "bug_avoid_setdaemon_setpriority_getthreadgroup_on_virtual_threads",
+      "message": "Do not call setDaemon, setPriority, or getThreadGroup on virtual threads. Use supported thread operations only.",
+      "line": 5,
+      "status": "violation"
+    },
+    {
+      "rule_id": "bug_avoid_setdaemon_setpriority_getthreadgroup_on_virtual_threads",
+      "message": "Do not call setDaemon, setPriority, or getThreadGroup on virtual threads. Use supported thread operations only.",
+      "line": 4,
+      "status": "violation"
+    }
+  ]
+}

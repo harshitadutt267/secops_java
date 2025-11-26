@@ -1,0 +1,84 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\XmlParserDosTest.java",
+  "vulnerabilities_found": 13,
+  "findings": [
+    {
+      "rule_id": "xml_parser_dos",
+      "message": "Always configure XML parsers to limit entity expansion, disable DTDs if not needed, and set appropriate limits on input size and nesting. Use secure libraries and keep dependencies up to date.",
+      "line": 33,
+      "status": "violation"
+    },
+    {
+      "rule_id": "xml_parser_dos",
+      "message": "Always configure XML parsers to limit entity expansion, disable DTDs if not needed, and set appropriate limits on input size and nesting. Use secure libraries and keep dependencies up to date.",
+      "line": 32,
+      "status": "violation"
+    },
+    {
+      "rule_id": "xml_parser_dos",
+      "message": "Always configure XML parsers to limit entity expansion, disable DTDs if not needed, and set appropriate limits on input size and nesting. Use secure libraries and keep dependencies up to date.",
+      "line": 29,
+      "status": "violation"
+    },
+    {
+      "rule_id": "xml_parser_dos",
+      "message": "Always configure XML parsers to limit entity expansion, disable DTDs if not needed, and set appropriate limits on input size and nesting. Use secure libraries and keep dependencies up to date.",
+      "line": 28,
+      "status": "violation"
+    },
+    {
+      "rule_id": "xml_parser_dos",
+      "message": "Always configure XML parsers to limit entity expansion, disable DTDs if not needed, and set appropriate limits on input size and nesting. Use secure libraries and keep dependencies up to date.",
+      "line": 26,
+      "status": "violation"
+    },
+    {
+      "rule_id": "xml_parser_dos",
+      "message": "Always configure XML parsers to limit entity expansion, disable DTDs if not needed, and set appropriate limits on input size and nesting. Use secure libraries and keep dependencies up to date.",
+      "line": 23,
+      "status": "violation"
+    },
+    {
+      "rule_id": "xml_parser_dos",
+      "message": "Always configure XML parsers to limit entity expansion, disable DTDs if not needed, and set appropriate limits on input size and nesting. Use secure libraries and keep dependencies up to date.",
+      "line": 22,
+      "status": "violation"
+    },
+    {
+      "rule_id": "xml_parser_dos",
+      "message": "Always configure XML parsers to limit entity expansion, disable DTDs if not needed, and set appropriate limits on input size and nesting. Use secure libraries and keep dependencies up to date.",
+      "line": 21,
+      "status": "violation"
+    },
+    {
+      "rule_id": "xml_parser_dos",
+      "message": "Always configure XML parsers to limit entity expansion, disable DTDs if not needed, and set appropriate limits on input size and nesting. Use secure libraries and keep dependencies up to date.",
+      "line": 19,
+      "status": "violation"
+    },
+    {
+      "rule_id": "xml_parser_dos",
+      "message": "Always configure XML parsers to limit entity expansion, disable DTDs if not needed, and set appropriate limits on input size and nesting. Use secure libraries and keep dependencies up to date.",
+      "line": 16,
+      "status": "violation"
+    },
+    {
+      "rule_id": "xml_parser_dos",
+      "message": "Always configure XML parsers to limit entity expansion, disable DTDs if not needed, and set appropriate limits on input size and nesting. Use secure libraries and keep dependencies up to date.",
+      "line": 15,
+      "status": "violation"
+    },
+    {
+      "rule_id": "xml_parser_dos",
+      "message": "Always configure XML parsers to limit entity expansion, disable DTDs if not needed, and set appropriate limits on input size and nesting. Use secure libraries and keep dependencies up to date.",
+      "line": 14,
+      "status": "violation"
+    },
+    {
+      "rule_id": "xml_parser_dos",
+      "message": "Always configure XML parsers to limit entity expansion, disable DTDs if not needed, and set appropriate limits on input size and nesting. Use secure libraries and keep dependencies up to date.",
+      "line": 12,
+      "status": "violation"
+    }
+  ]
+}

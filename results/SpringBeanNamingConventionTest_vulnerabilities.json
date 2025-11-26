@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\SpringBeanNamingConventionTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "spring_bean_naming_convention",
+      "message": "Bean method name should follow camelCase convention and not use ALL_CAPS or PascalCase.",
+      "line": 8,
+      "status": "violation"
+    }
+  ]
+}

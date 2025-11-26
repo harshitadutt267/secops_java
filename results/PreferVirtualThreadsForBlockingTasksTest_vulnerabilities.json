@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\PreferVirtualThreadsForBlockingTasksTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "reliability_prefer_virtual_threads_blocking_tasks",
+      "message": "Refactor blocking operations to use virtual threads instead of platform threads whenever possible.",
+      "line": 1,
+      "status": "violation"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\AvoidSqlQueriesRetrieveOnlyNecessaryFieldsTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "avoid_sql_queries_retrieve_only_necessary_fields",
+      "message": "Review all SQL queries and ensure that only the required columns are selected instead of using 'SELECT *'.",
+      "line": 11,
+      "status": "violation"
+    }
+  ]
+}

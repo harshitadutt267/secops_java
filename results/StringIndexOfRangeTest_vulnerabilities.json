@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\StringIndexOfRangeTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "bug_string_indexof_should_be_used_with_correct_ranges",
+      "message": "Always check that the start index and length arguments for String.indexOf are within the bounds of the string to prevent unexpected results or exceptions.",
+      "line": 5,
+      "status": "violation"
+    }
+  ]
+}

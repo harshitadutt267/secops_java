@@ -1,0 +1,30 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\SpringBeanSingletonInvocationTest.java",
+  "vulnerabilities_found": 4,
+  "findings": [
+    {
+      "rule_id": "spring_bean_singleton_invocation_in_configuration",
+      "message": "Do not invoke '@Bean' methods directly from within '@Configuration' classes when 'proxyBeanMethods' is false. Instead, inject beans using method parameters.",
+      "line": 13,
+      "status": "violation"
+    },
+    {
+      "rule_id": "spring_bean_singleton_invocation_in_configuration",
+      "message": "Do not invoke '@Bean' methods directly from within '@Configuration' classes when 'proxyBeanMethods' is false. Instead, inject beans using method parameters.",
+      "line": 11,
+      "status": "violation"
+    },
+    {
+      "rule_id": "spring_bean_singleton_invocation_in_configuration",
+      "message": "Do not invoke '@Bean' methods directly from within '@Configuration' classes when 'proxyBeanMethods' is false. Instead, inject beans using method parameters.",
+      "line": 8,
+      "status": "violation"
+    },
+    {
+      "rule_id": "spring_bean_singleton_invocation_in_configuration",
+      "message": "Do not invoke '@Bean' methods directly from within '@Configuration' classes when 'proxyBeanMethods' is false. Instead, inject beans using method parameters.",
+      "line": 7,
+      "status": "violation"
+    }
+  ]
+}

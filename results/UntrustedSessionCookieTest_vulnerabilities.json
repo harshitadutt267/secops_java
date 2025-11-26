@@ -1,0 +1,30 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\UntrustedSessionCookieTest.java",
+  "vulnerabilities_found": 4,
+  "findings": [
+    {
+      "rule_id": "security_avoid_untrusted_session_cookies",
+      "message": "Ensure cookies have secure flags (HttpOnly, Secure, SameSite) to prevent session hijacking.",
+      "line": 16,
+      "status": "violation"
+    },
+    {
+      "rule_id": "security_avoid_untrusted_session_cookies",
+      "message": "Ensure cookies have secure flags (HttpOnly, Secure, SameSite) to prevent session hijacking.",
+      "line": 15,
+      "status": "violation"
+    },
+    {
+      "rule_id": "security_avoid_untrusted_session_cookies",
+      "message": "Ensure cookies have secure flags (HttpOnly, Secure, SameSite) to prevent session hijacking.",
+      "line": 10,
+      "status": "violation"
+    },
+    {
+      "rule_id": "security_avoid_untrusted_session_cookies",
+      "message": "Ensure cookies have secure flags (HttpOnly, Secure, SameSite) to prevent session hijacking.",
+      "line": 9,
+      "status": "violation"
+    }
+  ]
+}

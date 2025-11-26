@@ -1,0 +1,18 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\MaintainabilityAvoidReluctantQuantifierEmptyMatchTest.java",
+  "vulnerabilities_found": 2,
+  "findings": [
+    {
+      "rule_id": "maintainability_avoid_reluctant_quantifier_empty_match",
+      "message": "Update regular expressions so that any reluctant quantifier is followed by an expression that cannot match the empty string.",
+      "line": 1,
+      "status": "violation"
+    },
+    {
+      "rule_id": "maintainability_avoid_reluctant_quantifier_empty_match",
+      "message": "Update regular expressions so that any reluctant quantifier is followed by an expression that cannot match the empty string.",
+      "line": 3,
+      "status": "violation"
+    }
+  ]
+}

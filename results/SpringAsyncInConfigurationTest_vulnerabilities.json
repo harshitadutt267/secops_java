@@ -1,0 +1,18 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\SpringAsyncInConfigurationTest.java",
+  "vulnerabilities_found": 2,
+  "findings": [
+    {
+      "rule_id": "spring_avoid_async_in_configuration_class",
+      "message": "Avoid using @Async in @Configuration classes in Spring Boot",
+      "line": 5,
+      "status": "violation"
+    },
+    {
+      "rule_id": "spring_avoid_async_in_configuration_class",
+      "message": "Avoid using @Async in @Configuration classes in Spring Boot",
+      "line": 1,
+      "status": "violation"
+    }
+  ]
+}

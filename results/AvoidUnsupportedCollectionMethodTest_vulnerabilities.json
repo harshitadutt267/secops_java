@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\AvoidUnsupportedCollectionMethodTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "reliable_avoid_unsupported_collection_method",
+      "message": "Avoid calling methods that are not supported by the specific collection implementation you are using. Refer to the Java documentation for the collection type to understand which operations are supported.",
+      "line": 1,
+      "status": "violation"
+    }
+  ]
+}

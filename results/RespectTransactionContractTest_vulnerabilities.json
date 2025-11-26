@@ -1,0 +1,18 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\RespectTransactionContractTest.java",
+  "vulnerabilities_found": 2,
+  "findings": [
+    {
+      "rule_id": "maintainability_respect_transaction_contract",
+      "message": "Ensure all @BeforeTransaction and @AfterTransaction methods follow Spring's contract for transactional tests.",
+      "line": 9,
+      "status": "violation"
+    },
+    {
+      "rule_id": "maintainability_respect_transaction_contract",
+      "message": "Ensure all @BeforeTransaction and @AfterTransaction methods follow Spring's contract for transactional tests.",
+      "line": 5,
+      "status": "violation"
+    }
+  ]
+}

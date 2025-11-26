@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\ScheduledAnnotationNoArgMethodsTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "spring_scheduled_annotation_no_arg_methods",
+      "message": "Refactor any '@Scheduled' methods to have no parameters.",
+      "line": 1,
+      "status": "violation"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\SpringStatusCodeTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "spring_set_appropriate_status_codes",
+      "message": "Always set appropriate HTTP status codes. Avoid using only ResponseEntity.ok() without proper error handling.",
+      "line": 10,
+      "status": "violation"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\ExposingNativeCodeThroughJavascriptInterfacesIsSecuritySensitiveTest.java",
+  "vulnerabilities_found": 7,
+  "findings": [
+    {
+      "rule_id": "maintainability_avoid_excessive_class_dependencies",
+      "message": "Refactor classes to reduce the number of dependencies, splitting responsibilities and promoting better modular design.",
+      "line": 1,
+      "status": "violation"
+    },
+    {
+      "rule_id": "maintainability_avoid_excessive_class_dependencies",
+      "message": "Refactor classes to reduce the number of dependencies, splitting responsibilities and promoting better modular design.",
+      "line": 11,
+      "status": "violation"
+    },
+    {
+      "rule_id": "maintainability_avoid_excessive_class_dependencies",
+      "message": "Refactor classes to reduce the number of dependencies, splitting responsibilities and promoting better modular design.",
+      "line": 8,
+      "status": "violation"
+    },
+    {
+      "rule_id": "maintainability_avoid_reluctant_quantifier_empty_match",
+      "message": "Update regular expressions so that any reluctant quantifier is followed by an expression that cannot match the empty string.",
+      "line": 1,
+      "status": "violation"
+    },
+    {
+      "rule_id": "maintainability_avoid_reluctant_quantifier_empty_match",
+      "message": "Update regular expressions so that any reluctant quantifier is followed by an expression that cannot match the empty string.",
+      "line": 11,
+      "status": "violation"
+    },
+    {
+      "rule_id": "maintainability_avoid_reluctant_quantifier_empty_match",
+      "message": "Update regular expressions so that any reluctant quantifier is followed by an expression that cannot match the empty string.",
+      "line": 8,
+      "status": "violation"
+    },
+    {
+      "rule_id": "exposing_native_code_through_javascript_interfaces_is_security_sensitive",
+      "message": "Avoid exposing native code to JavaScript in WebViews. If exposure is necessary, ensure that only trusted content is loaded and that all exposed methods are secured against misuse.",
+      "line": 1,
+      "status": "violation"
+    }
+  ]
+}

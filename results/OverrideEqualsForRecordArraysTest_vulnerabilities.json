@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\OverrideEqualsForRecordArraysTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "reliability_override_equals_record_arrays",
+      "message": "Override the equals method in records that contain array fields to compare array contents properly.",
+      "line": 1,
+      "status": "violation"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\MaintainabilityAvoidVarargsTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "maintainability_avoid_varargs_function_definitions",
+      "message": "Refactor functions to use explicit parameters instead of varargs when possible. This enhances readability and helps prevent errors related to argument handling.",
+      "line": 1,
+      "status": "violation"
+    }
+  ]
+}

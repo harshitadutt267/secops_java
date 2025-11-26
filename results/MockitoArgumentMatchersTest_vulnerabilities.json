@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\MockitoArgumentMatchersTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "mockito_argument_matchers_should_be_used_on_all_parameters",
+      "message": "Use argument matchers (such as any(), eq(), etc.) for every parameter in Mockito methods like when(), verify(), or given(). Mixing raw values and matchers can lead to errors.",
+      "line": 6,
+      "status": "violation"
+    }
+  ]
+}

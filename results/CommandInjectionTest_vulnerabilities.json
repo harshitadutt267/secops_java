@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\CommandInjectionTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "security_avoid_command_injection",
+      "message": "Avoid command injection from user input. Do not use untrusted input in system commands.",
+      "line": 7,
+      "status": "violation"
+    }
+  ]
+}

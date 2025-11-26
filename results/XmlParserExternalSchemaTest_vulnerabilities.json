@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\XmlParserExternalSchemaTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "security_disallow_external_schema_xml",
+      "message": "Configure XML parsers to disallow loading of external schemas. Use secure parser features and validate all XML input.",
+      "line": 14,
+      "status": "violation"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\SealedClassOmitPermittedTypesTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "sealed_class_omit_permitted_types",
+      "message": "Omit permitted types from the permits clause if they are declared in the same file as the sealed class.",
+      "line": 1,
+      "status": "violation"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\MaintainabilityUseConsumerBuildersTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "maintainability_use_consumer_builders",
+      "message": "Adopt Consumer Builder patterns for constructing and configuring objects instead of setting properties one by one.",
+      "line": 1,
+      "status": "violation"
+    }
+  ]
+}

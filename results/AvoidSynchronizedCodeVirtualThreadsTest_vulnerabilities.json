@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\AvoidSynchronizedCodeVirtualThreadsTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "avoid_synchronized_code_virtual_threads",
+      "message": "Refactor code to avoid using synchronized blocks or methods within tasks assigned to virtual threads.",
+      "line": 1,
+      "status": "violation"
+    }
+  ]
+}

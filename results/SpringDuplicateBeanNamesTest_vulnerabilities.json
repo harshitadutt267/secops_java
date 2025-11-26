@@ -1,0 +1,18 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\SpringDuplicateBeanNamesTest.java",
+  "vulnerabilities_found": 2,
+  "findings": [
+    {
+      "rule_id": "reliability_ensure_unique_bean_names",
+      "message": "Assign a unique name to every bean in @Configuration classes to avoid conflicts",
+      "line": 1,
+      "status": "violation"
+    },
+    {
+      "rule_id": "reliability_ensure_unique_bean_names",
+      "message": "Assign a unique name to every bean in @Configuration classes to avoid conflicts",
+      "line": 5,
+      "status": "violation"
+    }
+  ]
+}

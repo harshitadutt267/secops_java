@@ -1,0 +1,18 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\SensorResourceManagementTest.java",
+  "vulnerabilities_found": 2,
+  "findings": [
+    {
+      "rule_id": "maintainability_manage_sensor_resources",
+      "message": "Ensure sensors are properly unregistered when not in use to save battery.",
+      "line": 11,
+      "status": "violation"
+    },
+    {
+      "rule_id": "maintainability_manage_sensor_resources",
+      "message": "Ensure sensors are properly unregistered when not in use to save battery.",
+      "line": 10,
+      "status": "violation"
+    }
+  ]
+}

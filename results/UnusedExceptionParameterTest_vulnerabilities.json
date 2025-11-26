@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\UnusedExceptionParameterTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "java_unused_exception_parameter_should_use_unnamed_variable_pattern",
+      "message": "Use unnamed variable pattern for unused exception parameters instead of naming them.",
+      "line": 5,
+      "status": "violation"
+    }
+  ]
+}

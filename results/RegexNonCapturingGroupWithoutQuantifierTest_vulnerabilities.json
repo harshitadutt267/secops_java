@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\RegexNonCapturingGroupWithoutQuantifierTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "regex_non_capturing_group_without_quantifier",
+      "message": "Remove non-capturing groups that are not followed by a quantifier to simplify the regular expression.",
+      "line": 5,
+      "status": "violation"
+    }
+  ]
+}

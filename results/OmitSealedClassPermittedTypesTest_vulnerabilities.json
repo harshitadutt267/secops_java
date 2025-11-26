@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\OmitSealedClassPermittedTypesTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "maintainability_omit_permitted_types_sealed_class",
+      "message": "Remove explicit permitted type declarations from sealed classes when all permitted types are in the same file.",
+      "line": 1,
+      "status": "violation"
+    }
+  ]
+}

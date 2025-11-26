@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\MaintainabilityInitializeReusableResourcesInLambdaConstructorTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "maintainability_initialize_reusable_resources_in_lambda_constructor",
+      "message": "Initialize all reusable resources in the constructor of your Lambda function class. Avoid creating new instances of clients or connections inside the handler method.",
+      "line": 1,
+      "status": "violation"
+    }
+  ]
+}

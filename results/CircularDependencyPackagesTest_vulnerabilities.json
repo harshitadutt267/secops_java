@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\CircularDependencyPackagesTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "maintainability_resolve_circular_dependencies_packages",
+      "message": "Identify and refactor code to remove circular dependencies between packages, using interfaces or dependency inversion where appropriate.",
+      "line": 1,
+      "status": "violation"
+    }
+  ]
+}

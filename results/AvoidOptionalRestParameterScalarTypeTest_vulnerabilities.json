@@ -1,0 +1,30 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\AvoidOptionalRestParameterScalarTypeTest.java",
+  "vulnerabilities_found": 4,
+  "findings": [
+    {
+      "rule_id": "avoid_optional_rest_parameter_scalar_type",
+      "message": "Use object types (e.g., Integer, Boolean) for optional REST parameters instead of primitive types.",
+      "line": 1,
+      "status": "violation"
+    },
+    {
+      "rule_id": "avoid_optional_rest_parameter_scalar_type",
+      "message": "Use object types (e.g., Integer, Boolean) for optional REST parameters instead of primitive types.",
+      "line": 6,
+      "status": "violation"
+    },
+    {
+      "rule_id": "maintainability_avoid_reluctant_quantifier_empty_match",
+      "message": "Update regular expressions so that any reluctant quantifier is followed by an expression that cannot match the empty string.",
+      "line": 1,
+      "status": "violation"
+    },
+    {
+      "rule_id": "maintainability_avoid_reluctant_quantifier_empty_match",
+      "message": "Update regular expressions so that any reluctant quantifier is followed by an expression that cannot match the empty string.",
+      "line": 6,
+      "status": "violation"
+    }
+  ]
+}

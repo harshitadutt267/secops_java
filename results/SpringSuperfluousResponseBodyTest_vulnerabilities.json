@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\SpringSuperfluousResponseBodyTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "spring_remove_superfluous_responsebody",
+      "message": "@ResponseBody is superfluous in @RestController classes. Remove the @ResponseBody annotation.",
+      "line": 8,
+      "status": "violation"
+    }
+  ]
+}

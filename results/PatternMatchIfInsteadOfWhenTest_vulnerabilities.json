@@ -1,0 +1,48 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\PatternMatchIfInsteadOfWhenTest.java",
+  "vulnerabilities_found": 7,
+  "findings": [
+    {
+      "rule_id": "maintainability_use_when_instead_of_if_in_pattern_match",
+      "message": "Refactor pattern match bodies to use 'when' clauses instead of single 'if' statements for additional conditions.",
+      "line": 17,
+      "status": "violation"
+    },
+    {
+      "rule_id": "maintainability_use_when_instead_of_if_in_pattern_match",
+      "message": "Refactor pattern match bodies to use 'when' clauses instead of single 'if' statements for additional conditions.",
+      "line": 16,
+      "status": "violation"
+    },
+    {
+      "rule_id": "maintainability_use_when_instead_of_if_in_pattern_match",
+      "message": "Refactor pattern match bodies to use 'when' clauses instead of single 'if' statements for additional conditions.",
+      "line": 12,
+      "status": "violation"
+    },
+    {
+      "rule_id": "maintainability_use_when_instead_of_if_in_pattern_match",
+      "message": "Refactor pattern match bodies to use 'when' clauses instead of single 'if' statements for additional conditions.",
+      "line": 7,
+      "status": "violation"
+    },
+    {
+      "rule_id": "maintainability_use_when_instead_of_if_in_pattern_match",
+      "message": "Refactor pattern match bodies to use 'when' clauses instead of single 'if' statements for additional conditions.",
+      "line": 6,
+      "status": "violation"
+    },
+    {
+      "rule_id": "maintainability_use_when_instead_of_if_in_pattern_match",
+      "message": "Refactor pattern match bodies to use 'when' clauses instead of single 'if' statements for additional conditions.",
+      "line": 3,
+      "status": "violation"
+    },
+    {
+      "rule_id": "maintainability_use_when_instead_of_if_in_pattern_match",
+      "message": "Refactor pattern match bodies to use 'when' clauses instead of single 'if' statements for additional conditions.",
+      "line": 2,
+      "status": "violation"
+    }
+  ]
+}

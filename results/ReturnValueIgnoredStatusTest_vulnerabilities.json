@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\ReturnValueIgnoredStatusTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "reliability_do_not_ignore_status_return_values",
+      "message": "Always check and handle return values that indicate the status of an operation. Implement appropriate error handling or logging when such values indicate a failure or unexpected result.",
+      "line": 9,
+      "status": "violation"
+    }
+  ]
+}

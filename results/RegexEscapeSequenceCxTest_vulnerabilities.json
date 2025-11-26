@@ -1,0 +1,18 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\RegexEscapeSequenceCxTest.java",
+  "vulnerabilities_found": 2,
+  "findings": [
+    {
+      "rule_id": "regex_escape_sequence_cx_should_only_use_at_to_underscore",
+      "message": "Use the \\cX escape sequence only with characters in the @-_ range. For other control characters, use the appropriate escape or Unicode notation.",
+      "line": 6,
+      "status": "violation"
+    },
+    {
+      "rule_id": "regex_escape_sequence_cx_should_only_use_at_to_underscore",
+      "message": "Use the \\cX escape sequence only with characters in the @-_ range. For other control characters, use the appropriate escape or Unicode notation.",
+      "line": 5,
+      "status": "violation"
+    }
+  ]
+}

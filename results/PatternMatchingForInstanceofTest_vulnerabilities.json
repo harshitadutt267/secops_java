@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\PatternMatchingForInstanceofTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "pattern_matching_for_instanceof_operator_should_be_used_instead_of_simple_instanceof_cast",
+      "message": "Refactor code to use pattern matching for 'instanceof' where possible, replacing manual type checks and casts.",
+      "line": 1,
+      "status": "violation"
+    }
+  ]
+}

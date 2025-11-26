@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\MultilineStringConcatTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "maintainability_replace_multiline_concatenation_text_blocks",
+      "message": "Replace multiline string concatenation with a text block for better readability and maintainability.",
+      "line": 1,
+      "status": "violation"
+    }
+  ]
+}

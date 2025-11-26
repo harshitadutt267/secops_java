@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\RegexSingleCharacterAlternationTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "regex_single_character_alternation_class",
+      "message": "Replace single-character alternations with character classes in regular expressions.",
+      "line": 6,
+      "status": "violation"
+    }
+  ]
+}

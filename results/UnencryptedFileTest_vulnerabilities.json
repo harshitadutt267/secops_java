@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\UnencryptedFileTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "security_avoid_unencrypted_files",
+      "message": "Avoid unencrypted files. Use EncryptedFile or similar secure storage APIs.",
+      "line": 7,
+      "status": "violation"
+    }
+  ]
+}

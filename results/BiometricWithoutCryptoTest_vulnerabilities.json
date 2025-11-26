@@ -1,0 +1,18 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\BiometricWithoutCryptoTest.java",
+  "vulnerabilities_found": 2,
+  "findings": [
+    {
+      "rule_id": "security_avoid_biometric_without_crypto",
+      "message": "Always use biometric authentication in conjunction with a secure cryptographic solution, such as Android's Keystore system, to ensure that authentication cannot be bypassed and sensitive data remains protected.",
+      "line": 1,
+      "status": "violation"
+    },
+    {
+      "rule_id": "security_avoid_biometric_without_crypto",
+      "message": "Always use biometric authentication in conjunction with a secure cryptographic solution, such as Android's Keystore system, to ensure that authentication cannot be bypassed and sensitive data remains protected.",
+      "line": 4,
+      "status": "violation"
+    }
+  ]
+}

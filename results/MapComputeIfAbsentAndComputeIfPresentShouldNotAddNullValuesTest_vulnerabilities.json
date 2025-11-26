@@ -1,0 +1,18 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\MapComputeIfAbsentAndComputeIfPresentShouldNotAddNullValuesTest.java",
+  "vulnerabilities_found": 2,
+  "findings": [
+    {
+      "rule_id": "map_computeifabsent_and_computeifpresent_should_not_add_null_values",
+      "message": "Avoid returning null from the mapping functions passed to computeIfAbsent() and computeIfPresent(). Always return a non-null value or remove the mapping if no value is to be associated.",
+      "line": 8,
+      "status": "violation"
+    },
+    {
+      "rule_id": "map_computeifabsent_and_computeifpresent_should_not_add_null_values",
+      "message": "Avoid returning null from the mapping functions passed to computeIfAbsent() and computeIfPresent(). Always return a non-null value or remove the mapping if no value is to be associated.",
+      "line": 7,
+      "status": "violation"
+    }
+  ]
+}

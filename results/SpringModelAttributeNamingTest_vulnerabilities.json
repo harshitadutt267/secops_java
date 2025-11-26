@@ -1,0 +1,18 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\SpringModelAttributeNamingTest.java",
+  "vulnerabilities_found": 2,
+  "findings": [
+    {
+      "rule_id": "spring_model_attributes_java_identifier_naming",
+      "message": "Model attribute names should follow Java identifier naming conventions",
+      "line": 1,
+      "status": "violation"
+    },
+    {
+      "rule_id": "spring_model_attributes_java_identifier_naming",
+      "message": "Model attribute names should follow Java identifier naming conventions",
+      "line": 6,
+      "status": "violation"
+    }
+  ]
+}

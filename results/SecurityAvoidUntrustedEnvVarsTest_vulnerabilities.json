@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\SecurityAvoidUntrustedEnvVarsTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "security_avoid_untrusted_env_vars",
+      "message": "Never use untrusted or user-controlled input to define environment variables. Validate and sanitize all sources before use.",
+      "line": 1,
+      "status": "violation"
+    }
+  ]
+}

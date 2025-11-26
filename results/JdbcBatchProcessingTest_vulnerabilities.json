@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\JdbcBatchProcessingTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "maintainability_use_batch_processing_jdbc",
+      "message": "Use batch processing for repeated SQL operations instead of executing statements one by one.",
+      "line": 14,
+      "status": "violation"
+    }
+  ]
+}

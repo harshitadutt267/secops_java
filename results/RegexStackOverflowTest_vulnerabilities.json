@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\RegexStackOverflowTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "regular_expressions_should_not_overflow_the_stack",
+      "message": "Review and refactor regular expressions to avoid patterns that can cause excessive recursion or stack overflows. Prefer non-recursive constructs and test regexes with large and complex inputs.",
+      "line": 5,
+      "status": "violation"
+    }
+  ]
+}

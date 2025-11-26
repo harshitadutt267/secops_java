@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\PreferRecordPatternTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "general_prefer_record_pattern_field_access",
+      "message": "Refactor code to use record pattern matching instead of explicit field access when working with records.",
+      "line": 1,
+      "status": "violation"
+    }
+  ]
+}

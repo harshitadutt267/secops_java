@@ -1,0 +1,24 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\AvoidSettingConstantPreparedStatementParametersMultipleTimesTest.java",
+  "vulnerabilities_found": 3,
+  "findings": [
+    {
+      "rule_id": "avoid_setting_constant_preparedstatement_parameters_multiple_times",
+      "message": "Set each constant parameter in a PreparedStatement only once. If a parameter value does not change, avoid resetting it multiple times.",
+      "line": 1,
+      "status": "violation"
+    },
+    {
+      "rule_id": "avoid_setting_constant_preparedstatement_parameters_multiple_times",
+      "message": "Set each constant parameter in a PreparedStatement only once. If a parameter value does not change, avoid resetting it multiple times.",
+      "line": 5,
+      "status": "violation"
+    },
+    {
+      "rule_id": "avoid_sql_queries_retrieve_only_necessary_fields",
+      "message": "Review all SQL queries and ensure that only the required columns are selected instead of using 'SELECT *'.",
+      "line": 8,
+      "status": "violation"
+    }
+  ]
+}

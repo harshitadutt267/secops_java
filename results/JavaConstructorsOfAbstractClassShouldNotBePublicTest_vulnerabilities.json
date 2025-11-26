@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\JavaConstructorsOfAbstractClassShouldNotBePublicTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "java_constructors_of_abstract_class_should_not_be_public",
+      "message": "Use 'protected' or package-private constructors in abstract classes to prevent direct instantiation.",
+      "line": 1,
+      "status": "violation"
+    }
+  ]
+}

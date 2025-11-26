@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\MathClampManualTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "java_use_built_in_math_clamp_methods",
+      "message": "Use built-in Math.clamp methods instead of manual min/max combinations.",
+      "line": 4,
+      "status": "violation"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\SensitiveInfoLoggingTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "java_sonarsource_rspec_7610",
+      "message": "Sensitive information should not be logged in production builds.",
+      "line": 4,
+      "status": "violation"
+    }
+  ]
+}

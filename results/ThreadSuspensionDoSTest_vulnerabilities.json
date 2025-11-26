@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\ThreadSuspensionDoSTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "security_thread_suspension_dos",
+      "message": "Avoid using deprecated thread control methods that can be exploited for DoS attacks.",
+      "line": 5,
+      "status": "violation"
+    }
+  ]
+}

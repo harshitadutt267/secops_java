@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\MaintainabilityAvoidEmptyGroupsInRegexTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "maintainability_avoid_empty_groups_in_regex",
+      "message": "Remove empty groups from regular expressions to improve clarity and avoid confusion.",
+      "line": 6,
+      "status": "violation"
+    }
+  ]
+}

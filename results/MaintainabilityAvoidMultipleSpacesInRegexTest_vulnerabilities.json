@@ -1,0 +1,18 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\MaintainabilityAvoidMultipleSpacesInRegexTest.java",
+  "vulnerabilities_found": 2,
+  "findings": [
+    {
+      "rule_id": "maintainability_avoid_multiple_spaces_in_regex",
+      "message": "Use \\s+ or \\s* instead of multiple consecutive spaces in regular expressions.",
+      "line": 1,
+      "status": "violation"
+    },
+    {
+      "rule_id": "maintainability_avoid_multiple_spaces_in_regex",
+      "message": "Use \\s+ or \\s* instead of multiple consecutive spaces in regular expressions.",
+      "line": 3,
+      "status": "violation"
+    }
+  ]
+}

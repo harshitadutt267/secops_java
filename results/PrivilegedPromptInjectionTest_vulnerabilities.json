@@ -1,0 +1,12 @@
+{
+  "file_scanned": "D:\\secops_java\\tests\\PrivilegedPromptInjectionTest.java",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "security_prevent_injection_privileged_prompts",
+      "message": "Validate and sanitize all inputs to privileged prompts. Use parameterized APIs and avoid directly concatenating user input into commands or queries. Regularly review code for injection risks and apply security best practices.",
+      "line": 1,
+      "status": "violation"
+    }
+  ]
+}
